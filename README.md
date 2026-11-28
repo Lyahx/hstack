@@ -38,6 +38,8 @@ python3 scripts/check-refs.py
 
 ## Usage
 
+pstack starts itself: a SessionStart hook (`hooks/session-start.md`) tells Claude to load poteto-mode for multi-step work, so no slash command is needed. With [superpowers](https://github.com/obra/superpowers) installed, superpowers drives the process (brainstorming, plans, debugging, TDD, verification) and pstack adds its principles, prose rules and design/review skills on top. Without it, pstack works alone.
+
 Type `/pstack:poteto-mode` at the start of a task. It opens a todo list whose first item is reading the
 principles index, matches your task to one of fifteen playbooks, copies that playbook's steps in verbatim, and
 routes to the other skills as the steps fire.
